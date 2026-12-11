@@ -1,56 +1,71 @@
 # Abraham Oluwaniyi
 
-**Software Engineer | Frontend & Backend Development**
+**Software Engineer | Full-Stack Engineering | AI Engineering**
 
-I build software products and work across the stack, from user interfaces to backend services and data processing systems.
+I build software products that solve real problems and create meaningful value. My work spans frontend and backend engineering, application architecture, and AI-powered systems.
 
-Currently focused on backend engineering, database systems, distributed processing, and AI-powered applications.
+I enjoy taking ideas from concept to implementation, building reliable systems, and making thoughtful engineering decisions that translate into better products.
 
-[Portfolio](https://abraham-dev-red.vercel.app) · [LinkedIn](https://www.linkedin.com/in/abraham-oluwaniyi-888534366) · [Email](mailto:abrahamoluwaniyi50@gmail.com)
+[Portfolio](https://abraham-dev-red.vercel.app) · [LinkedIn](https://www.linkedin.com/in/abraham-oluwaniyi-888534366) · [Email](mailto\:abrahamoluwaniyi50@gmail.com)
 
 ---
 
 ### About
 
-I'm a Software Engineering student at Obafemi Awolowo University (OAU) with a background in frontend development and a growing focus on backend engineering.
+I'm a Software Engineering student at Obafemi Awolowo University (OAU), passionate about building impactful software and solving problems through technology.
 
-I enjoy understanding how software works beyond the interface: API design, database interactions, asynchronous processing, system architecture, and the engineering decisions that make applications reliable.
+I work across the full stack, building user-facing applications, backend services, APIs, and data-processing workflows. I'm particularly interested in the intersection of software engineering, scalable systems, and artificial intelligence.
 
-I learn by building, experimenting with different technologies, and solving practical engineering problems.
+Beyond writing code, I care about understanding the problems behind the products I build, making sound architectural decisions, and delivering solutions that provide real value.
 
 ### Selected Projects
 
-| Project | Description | Stack |
-|---|---|---|
+| Project                               | What it does                                                                                        | Technologies                                     |
+| ------------------------------------- | --------------------------------------------------------------------------------------------------- | ------------------------------------------------ |
 | [BRAUDLE](https://braudle.vercel.app) | AI-powered learning platform that transforms study materials into interactive learning experiences. | Next.js, TypeScript, MongoDB, Redis, BullMQ, RAG |
-| [Voxy](https://voxyai.vercel.app) | Multilingual AI business assistant for customer interactions and business operations. | Next.js, TypeScript, AI |
-| [AXIS](https://useaxis.onrender.com) | Authorization and spending-control infrastructure for AI agents. | Backend, APIs, Financial Infrastructure |
-| Axile | Event ticketing platform with organizer dashboards, payment flows, and internal tools. | React, Next.js, TypeScript |
+| [Voxy](https://voxyai.vercel.app)     | AI-powered multilingual business assistant for customer interactions and business operations.       | Next.js, TypeScript, AI                          |
+| [AXIS](https://useaxis.onrender.com)  | Spending authorization and control infrastructure for autonomous AI agents.                         | Backend Engineering, APIs                        |
+| Axile                                 | Event ticketing platform with organizer dashboards, payment flows, and internal tools.              | React, Next.js, TypeScript                       |
 
-### Technical Skills
+### Tech Stack
 
-**Languages:** JavaScript, TypeScript, Python, SQL
+**Languages**
 
-**Frontend:** React, Next.js, HTML, CSS, Tailwind CSS
+\<p>
+&#x20; \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg)" width="40" alt="JavaScript" />
+&#x20; \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg)" width="40" alt="TypeScript" />
+&#x20; \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg)" width="40" alt="Python" />
+\</p>
 
-**Backend:** Node.js, Express.js, FastAPI, REST APIs
+**Frontend**
 
-**Databases & Storage:** MongoDB, PostgreSQL, Redis, Supabase
+\<p>
+&#x20; \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg)" width="40" alt="React" />
+&#x20; \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/nextjs/nextjs-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/nextjs/nextjs-original.svg)" width="40" alt="Next.js" />
+\</p>
 
-**Infrastructure & Processing:** Docker, BullMQ, Cloudflare R2, GitHub Actions
+**Backend**
 
-**Tools:** Git, GitHub, Postman, Vercel
+\<p>   \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg)" width="40" alt="Node.js" />   \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg)" width="40" alt="Express.js" />   \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/fastapi/fastapi-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/fastapi/fastapi-original.svg)" width="40" alt="FastAPI" /> \</p>
 
-### Current Focus
+**Databases & Infrastructure**
 
-- Backend architecture and API design.
-- PostgreSQL, database internals, and query optimization.
-- Asynchronous processing, queues, and distributed systems.
-- Caching, concurrency, and system reliability.
-- AI engineering, RAG pipelines, and agentic systems.
+\<p>   \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg)" width="40" alt="MongoDB" />   \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg)" width="40" alt="PostgreSQL" />   \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg)" width="40" alt="Redis" />   \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg)" width="40" alt="Docker" />   \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/cloudflare/cloudflare-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/cloudflare/cloudflare-original.svg)" width="40" alt="Cloudflare" /> \</p>
 
-### Connect
+**Tools**
 
-- Portfolio: [abraham-dev-red.vercel.app](https://abraham-dev-red.vercel.app)
-- LinkedIn: [Abraham Oluwaniyi](https://www.linkedin.com/in/abraham-oluwaniyi-888534366)
-- Email: [abrahamoluwaniyi50@gmail.com](mailto:abrahamoluwaniyi50@gmail.com)
+\<p>   \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg)" width="40" alt="Git" />   \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg)" width="40" alt="GitHub" />   \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/postman/postman-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/postman/postman-original.svg)" width="40" alt="Postman" />   \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/vercel/vercel-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/vercel/vercel-original.svg)" width="40" alt="Vercel" /> \</p>
+
+### Engineering Interests
+
+- Full-stack application development and architecture.
+- Backend systems, distributed processing, and system reliability.
+- Database engineering, performance, and data management.
+- Artificial intelligence, RAG systems, and autonomous agents.
+- Building technology that solves meaningful business and user problems.
+
+### Let's Connect
+
+Open to engineering opportunities, collaborations, and building products that make a difference.
+
+[Portfolio](https://abraham-dev-red.vercel.app) · [LinkedIn](https://www.linkedin.com/in/abraham-oluwaniyi-888534366) · [Email](mailto\:abrahamoluwaniyi50@gmail.com)
