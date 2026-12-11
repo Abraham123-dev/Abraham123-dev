@@ -6,7 +6,7 @@ I build software products that solve real problems and create meaningful value. 
 
 I enjoy taking ideas from concept to implementation, building reliable systems, and making thoughtful engineering decisions that translate into better products.
 
-[Portfolio](https://abraham-dev-red.vercel.app) · [LinkedIn](https://www.linkedin.com/in/abraham-oluwaniyi-888534366) · [Email](mailto\:abrahamoluwaniyi50@gmail.com)
+[Portfolio](https://abraham-dev-red.vercel.app) · [LinkedIn](https://www.linkedin.com/in/abraham-oluwaniyi-888534366) · [Email](mailto:abrahamoluwaniyi50@gmail.com)
 
 ---
 
@@ -20,41 +20,34 @@ Beyond writing code, I care about understanding the problems behind the products
 
 ### Selected Projects
 
-| Project                               | What it does                                                                                        | Technologies                                     |
-| ------------------------------------- | --------------------------------------------------------------------------------------------------- | ------------------------------------------------ |
+| Project | What it does | Technologies |
+| --- | --- | --- |
 | [BRAUDLE](https://braudle.vercel.app) | AI-powered learning platform that transforms study materials into interactive learning experiences. | Next.js, TypeScript, MongoDB, Redis, BullMQ, RAG |
-| [Voxy](https://voxyai.vercel.app)     | AI-powered multilingual business assistant for customer interactions and business operations.       | Next.js, TypeScript, AI                          |
-| [AXIS](https://useaxis.onrender.com)  | Spending authorization and control infrastructure for autonomous AI agents.                         | Backend Engineering, APIs                        |
-| Axile                                 | Event ticketing platform with organizer dashboards, payment flows, and internal tools.              | React, Next.js, TypeScript                       |
+| [Voxy](https://voxyai.vercel.app) | AI-powered multilingual business assistant for customer interactions and business operations. | Next.js, TypeScript, AI |
+| [AXIS](https://useaxis.onrender.com) | Spending authorization and control infrastructure for autonomous AI agents. | Backend Engineering, APIs |
+| Axile | Event ticketing platform with organizer dashboards, payment flows, and internal tools. | React, Next.js, TypeScript |
 
 ### Tech Stack
 
 **Languages**
 
-\<p>
-&#x20; \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg)" width="40" alt="JavaScript" />
-&#x20; \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg)" width="40" alt="TypeScript" />
-&#x20; \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg)" width="40" alt="Python" />
-\</p>
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=000) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 
 **Frontend**
 
-\<p>
-&#x20; \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg)" width="40" alt="React" />
-&#x20; \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/nextjs/nextjs-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/nextjs/nextjs-original.svg)" width="40" alt="Next.js" />
-\</p>
+![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=next.js&logoColor=white)
 
 **Backend**
 
-\<p>   \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg)" width="40" alt="Node.js" />   \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg)" width="40" alt="Express.js" />   \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/fastapi/fastapi-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/fastapi/fastapi-original.svg)" width="40" alt="FastAPI" /> \</p>
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=node.js&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white) ![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat&logo=express&logoColor=white)
 
-**Databases & Infrastructure**
+**Data & Infrastructure**
 
-\<p>   \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg)" width="40" alt="MongoDB" />   \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg)" width="40" alt="PostgreSQL" />   \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg)" width="40" alt="Redis" />   \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg)" width="40" alt="Docker" />   \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/cloudflare/cloudflare-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/cloudflare/cloudflare-original.svg)" width="40" alt="Cloudflare" /> \</p>
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white) ![BullMQ](https://img.shields.io/badge/BullMQ-C62828?style=flat) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat&logo=cloudflare&logoColor=white)
 
 **Tools**
 
-\<p>   \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg)" width="40" alt="Git" />   \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg)" width="40" alt="GitHub" />   \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/postman/postman-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/postman/postman-original.svg)" width="40" alt="Postman" />   \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/vercel/vercel-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/vercel/vercel-original.svg)" width="40" alt="Vercel" /> \</p>
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat&logo=vercel&logoColor=white)
 
 ### Engineering Interests
 
@@ -68,4 +61,4 @@ Beyond writing code, I care about understanding the problems behind the products
 
 Open to engineering opportunities, collaborations, and building products that make a difference.
 
-[Portfolio](https://abraham-dev-red.vercel.app) · [LinkedIn](https://www.linkedin.com/in/abraham-oluwaniyi-888534366) · [Email](mailto\:abrahamoluwaniyi50@gmail.com)
+[Portfolio](https://abraham-dev-red.vercel.app) · [LinkedIn](https://www.linkedin.com/in/abraham-oluwaniyi-888534366) · [Email](mailto:abrahamoluwaniyi50@gmail.com)
