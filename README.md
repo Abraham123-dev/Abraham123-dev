@@ -26,7 +26,7 @@ Beyond writing code, I care about understanding the problems behind the products
 | Project | What it does | Technologies |
 |:---|:---|:---|
 | [**BRAUDLE**](https://braudle.vercel.app) | AI-powered learning platform that transforms study materials into interactive learning experiences. | Next.js, TypeScript, MongoDB, Redis, BullMQ, RAG |
-| [**Voxy**](https://voxyai.vercel.app) | AI-powered multilingual business assistant for customer interactions and business operations. | Next.js, TypeScript, AI |
+| [**Voxy**](https://voxyapp.vercel.app) | AI-powered multilingual business assistant for customer interactions and business operations. | Next.js, TypeScript, AI |
 | [**AXIS**](https://useaxis.onrender.com) | Spending authorization and control infrastructure for autonomous AI agents. | Backend Engineering, APIs |
 | **Axile** | Event ticketing platform with organizer dashboards, payment flows, and internal tools. | React, Next.js, TypeScript |
 
