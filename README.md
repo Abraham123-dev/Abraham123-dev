@@ -1,18 +1,19 @@
-Abraham Oluwaniyi
 
-Software Engineer | Full-Stack Engineering | AI Engineering
+# Abraham Oluwaniyi
+
+**Software Engineer | Full-Stack Engineering | AI Engineering**
 
 I build software products that solve real problems and create meaningful value. My work spans frontend and backend engineering, application architecture, and AI-powered systems.
 
 I enjoy taking ideas from concept to implementation, building reliable systems, and making thoughtful engineering decisions that translate into better products.
 
-"Portfolio" (https://abraham-dev-red.vercel.app) · "LinkedIn" (https://www.linkedin.com/in/abraham-oluwaniyi-888534366) · "Email" (mailto:abrahamoluwaniyi50@gmail.com)
+[Portfolio](https://abraham-dev-red.vercel.app) · [LinkedIn](https://www.linkedin.com/in/abraham-oluwaniyi-888534366) · [Email](mailto:abrahamoluwaniyi50@gmail.com)
 
 ---
 
-About
+## About
 
-I'm a Software Engineering student at Obafemi Awolowo University (OAU), passionate about building impactful software and solving problems through technology.
+I'm a Software Engineering student at **Obafemi Awolowo University (OAU)**, passionate about building impactful software and solving problems through technology.
 
 I work across the full stack, building user-facing applications, backend services, APIs, and data-processing workflows. I'm particularly interested in the intersection of software engineering, scalable systems, and artificial intelligence.
 
@@ -20,55 +21,56 @@ Beyond writing code, I care about understanding the problems behind the products
 
 ---
 
-Selected Projects
+## Selected Projects
 
-Project| What it does| Technologies
-"BRAUDLE" (https://braudle.vercel.app)| AI-powered learning platform that transforms study materials into interactive learning experiences.| Next.js, TypeScript, MongoDB, Redis, BullMQ, RAG
-"Voxy" (https://voxyai.vercel.app)| AI-powered multilingual business assistant for customer interactions and business operations.| Next.js, TypeScript, AI
-"AXIS" (https://useaxis.onrender.com)| Spending authorization and control infrastructure for autonomous AI agents.| Backend Engineering, APIs
-Axile| Event ticketing platform with organizer dashboards, payment flows, and internal tools.| React, Next.js, TypeScript
-
----
-
-Tech Stack
-
-Languages
-
-"SQL" (https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-"TypeScript" (https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-"Python" (https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-"JavaScript" (https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-
-Frontend
-
-"React" (https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-"Next.js" (https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-
-Backend
-
-"Node.js" (https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-"FastAPI" (https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-"Express.js" (https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-
-Data & Infrastructure
-
-"PostgreSQL" (https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-"MongoDB" (https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-"Redis" (https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-"BullMQ" (https://img.shields.io/badge/BullMQ-CB3837?style=for-the-badge)
-"Docker" (https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-"Cloudflare" (https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
-
-Tools
-
-"Git" (https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-"GitHub" (https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-"Postman" (https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-"Vercel" (https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+| Project | What it does | Technologies |
+|:---|:---|:---|
+| [**BRAUDLE**](https://braudle.vercel.app) | AI-powered learning platform that transforms study materials into interactive learning experiences. | Next.js, TypeScript, MongoDB, Redis, BullMQ, RAG |
+| [**Voxy**](https://voxyai.vercel.app) | AI-powered multilingual business assistant for customer interactions and business operations. | Next.js, TypeScript, AI |
+| [**AXIS**](https://useaxis.onrender.com) | Spending authorization and control infrastructure for autonomous AI agents. | Backend Engineering, APIs |
+| **Axile** | Event ticketing platform with organizer dashboards, payment flows, and internal tools. | React, Next.js, TypeScript |
 
 ---
 
-Engineering Interests
+## Tech Stack
+
+### Languages
+
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+
+### Frontend
+
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+
+### Backend
+
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
+
+### Data & Infrastructure
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![BullMQ](https://img.shields.io/badge/BullMQ-CB3837?style=for-the-badge)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
+
+### Tools
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+
+---
+
+## Engineering Interests
 
 - Full-stack application development and architecture.
 - Backend systems, distributed processing, and system reliability.
@@ -78,8 +80,8 @@ Engineering Interests
 
 ---
 
-Let's Connect
+## Let's Connect
 
 Open to engineering opportunities, collaborations, and building products that make a difference.
 
-"Portfolio" (https://abraham-dev-red.vercel.app) · "LinkedIn" (https://www.linkedin.com/in/abraham-oluwaniyi-888534366) · "Email" (mailto:abrahamoluwaniyi50@gmail.com)
+[Portfolio](https://abraham-dev-red.vercel.app) · [LinkedIn](https://www.linkedin.com/in/abraham-oluwaniyi-888534366) · [Email](mailto:abrahamoluwaniyi50@gmail.com)
